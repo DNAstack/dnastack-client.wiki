@@ -1,4 +1,4 @@
-## dnastack-client-library 3.1
+## dnastack-client-library 3.1.17
 
 * The source code is now open-source. 🎉 
 * Switched the license from MIT to Apache 2.
